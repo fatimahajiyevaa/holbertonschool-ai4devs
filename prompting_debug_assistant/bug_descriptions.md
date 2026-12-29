@@ -1,41 +1,45 @@
-# Bug Descriptions
+Bug Descriptions
 
-## Bug 1 - bug1.py
+Bug 1 - bug1.py
 
-**Intended Behavior:** Show the person's name, age and city.
+Intended Behavior: Show the person's name, age and city.
 
-**Issue Type:** Syntax Error.
+Issue Type: Syntax Error
 
-**Notes:** There is a missing closing bracket in the last print line.
+Notes: The last print statement is missing a closing parenthesis. Because of this, the program cannot run.
 
-## Bug 2 - bug2.py
 
-**Intended Behavior:** Divide two numbers and show the answer.
+Bug 2 - bug2.py
 
-**Issue Type:** Runtime Error.
+Intended Behavior: Divide two numbers and show the result.
 
-**Notes:** The second number is zero, so the program cannot divide it.
+Issue Type: Runtime Error
 
-## Bug 3 - bug3.py
+Notes: The second number is zero. The program cannot divide a number by zero and causes an error when it runs.
 
-**Intended Behavior:** Add three numbers and print the result.
 
-**Issue Type:** Logical Error.
+Bug 3 - bug3.py
 
-**Notes:** The program uses subtraction instead of addition when showing the answer.
+Intended Behavior: Add three numbers and print the total.
 
-## Bug 4 - bug4.js
+Issue Type: Logical Error
 
-**Intended Behavior:** Print numbers from 1 to 10.
+Notes: The program calculates the sum but uses subtraction when printing the result. Because of this, the answer is incorrect.
 
-**Issue Type:** Loop Error.
 
-**Notes:** The loop stops at 9 and does not print 10.
+Bug 4 - bug4.js
 
-## Bug 5 - bug5.c
+Intended Behavior: Print numbers from 1 to 10.
 
-**Intended Behavior:** Add five numbers from an array and show the total.
+Issue Type: Loop Error
 
-**Issue Type:** Array Error.
+Notes: The loop stops at 9 because the condition is i < end. It should also print 10.
 
-**Notes:** The loop tries to access an index that does not exist in the array.
+
+Bug 5 - bug5.c
+
+Intended Behavior: Add five numbers from an array and show the total.
+
+Issue Type: Array Error
+
+Notes: The array has five elements, but the loop tries to access index 5. The valid indexes are from 0 to 4, so this causes an out-of-bounds access.
